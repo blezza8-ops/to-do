@@ -27,7 +27,7 @@ function initTheme() {
     
     switchThemeButton.style.backgroundImage 
     = isNight 
-    ? "url('./images/sprite/icon-theme-day.svg')"
+    ? "url('../images/sprite/icon-theme-day.svg')"
     : ''
 
     isNight?newModal.classList.add('scheme-night'):newModal.classList.remove('scheme-night')

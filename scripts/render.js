@@ -27,6 +27,7 @@ function renderNote() {
   });
   getState()
   onSearchNote()
+  displayEmptyBlock()
 }
 
 ulEl.addEventListener("click", (event) => {
