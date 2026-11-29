@@ -1,0 +1,20 @@
+//global
+@import "./global/normalize";
+@import "./global/variables";
+@import "./global/reboot";
+@import "./global/visually-hidden";
+@import "./global/container";
+
+//blocks
+@import "./blocks/btn";
+@import "./blocks/custom-input";
+@import "./blocks/todo-hero";
+@import "./blocks/todo-head";
+@import "./blocks/todo-body";
+@import "./blocks/todo-item";
+@import "./blocks/todo-list";
+@import "./blocks/todo-empty";
+@import "./blocks/new-note";
+@import "./blocks/edit-note";
+@import "./blocks/theme";
+@import "./blocks/overlay";

@@ -1,0 +1,12 @@
+.todo__body-empty {
+    text-align: center;
+
+    &__img {
+        margin: 0 0 30px 0;
+        width: 400px
+    }
+
+    &__text {
+        font-size: 30px;
+    }
+}

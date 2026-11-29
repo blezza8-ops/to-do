@@ -1,0 +1,24 @@
+.theme-day {
+    background-color: $color-white;
+}
+
+.theme-night {
+    background-color: $color-night-t;
+    color: $color-white;
+}
+
+.scheme-night {
+    background-color: $color-fs-dark;
+    color: $color-white;
+    border: none;
+
+    &::placeholder {
+        color: $color-purple-dust;
+        opacity: 0.6;
+    }
+
+    &:focus-visible {
+        outline: $color-night-t;
+        box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.5);
+    }
+}

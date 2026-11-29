@@ -1,0 +1,51 @@
+.todo__head {
+    margin: 0 0 40px 0;
+    
+    &-title {
+        text-align: center;
+        font-size: 60px;
+        text-transform: uppercase;
+        margin: 0 0 40px 0;
+    }
+
+    &-controls {
+        display: flex;
+        gap: 20px;
+    }
+
+    &-input__block {
+        position: relative;
+        width: fit-content;
+        &::before {
+            position: absolute;
+            content: '';
+            width: 20px;
+            height: 20px;
+            background-image: url('/images/sprite/icon-search.svg');
+            background-repeat: no-repeat;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+    }
+
+    &-input__search {
+        width: 700px;
+    }
+
+    &-button__theme {
+        background-image: url('/images/sprite/icon-theme-night.svg');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 20px;
+        height: 40px;
+        width: 40px;
+        
+    }
+
+    &-button__add {
+    font-size: 20px;
+    display: flex;
+    align-items: center
+    }
+}

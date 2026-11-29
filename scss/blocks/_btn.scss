@@ -1,0 +1,23 @@
+.btn {
+    background-color: $color-purple-suf;
+    border: unset;
+    border-radius: 5px;
+    padding: 10px 22px;
+    height: 40px;
+
+    &:hover {
+        background-color: $color-purple-mas;
+    }
+
+    &__item {
+        background-color: transparent;
+        background-repeat: no-repeat;
+        background-size: 16px;
+        background-position: center;
+        border: none;
+        color: $color-fs-dark;
+        cursor: pointer;
+        width: 20px;
+        height: 20px;
+    }
+}

@@ -1,0 +1,55 @@
+.todo__item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  &-left {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+  }
+
+  &-checkbox {
+    appearance: none;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid $color-purple;
+    cursor: pointer;
+
+    &::after {
+      content: "";
+      position: absolute;
+      background-image: url(../images/sprite/icon-checked.svg);
+      background-color: $color-purple;
+      background-position: center 5px;
+      border-radius: 4px;
+      background-repeat: no-repeat;
+    }
+
+    &:checked::after {
+        width: 100%;
+        height: 100%;
+      }
+  }
+
+  &-text {
+    font-size: 20px;
+  }
+
+  &-right {
+    display: flex;
+    gap: 16px;
+  }
+
+  &-btn__edit {
+    background-image: url("/images/sprite/icon-edit.svg");
+  }
+
+  &-btn__delete {
+    background-image: url("/images/sprite/icon-trash.svg");
+    background-size: 20px;
+  }
+}

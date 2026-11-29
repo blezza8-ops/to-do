@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>To-do</title>
+</head>
+<body>
+    <main>
+        <section class="todo">
+            <div class="container">
+                <div class="todo__wrapper">
+                    <div class="todo__hero">
+                        <div class="todo__head">
+                            <h1 class="todo__head-title">to-do</h1>
+                            <div class="todo__head-controls">
+                                <div class="todo__head-input__block">
+                                    <input class="todo__head-input__search custom-input" type="text" placeholder="Search note..." aria-label="Search notes">
+                                </div>
+                                <button class="todo__head-button__theme btn" type="button" aria-label="toggle theme"></button>
+                                <button class="todo__head-button__add btn" type="button" aria-label="add new note">+</button>
+                            </div>
+                        </div>
+                        <div class="todo__body">
+                            <ul class="todo__list">
+                            </ul>
+                        </div>
+                        <div class="todo__body-empty">
+                            <img class="todo__body-empty__img" src="./images/empty-img-detective.png" 
+                               srcset="./images/empty-img-detective-x2.png 2x" alt="detective" width="240" height="180">
+                            <span class="todo__body-empty__text">Empty...</span>
+                        </div>
+                        <div class="new-note">
+                            <div class="new-note__head">
+                                <h2 class="new-note__title">New note</h2>
+                                <input class="new-note__input custom-input" id="new-note-input" type="text" placeholder="New note..." aria-label="Add new note">
+                                <p class="new-note__error">Please enter text</p>
+                            </div>
+                            <div class="new-note__buttons">
+                                <button class="new-note__button-apply btn">Apply</button>
+                                <button class="new-note__button-cancel btn">Cancel</button>
+                            </div>
+                        </div>
+                        <div class="edit-note">
+                            <div class="edit-note__head">
+                                <h2 class="edit-note__title">Edit note</h2>
+                                <input class="edit-note__input custom-input" id="edit-note-input" type="text" placeholder="edit note..." aria-label="edit note">
+                                <p class="edit-note__error">Please enter text</p>
+                            </div>
+                            <div class="edit-note__buttons">
+                                <button class="edit-note__button-apply btn">Apply</button>
+                                <button class="edit-note__button-cancel btn">Cancel</button>
+                            </div>
+                        </div>
+                        <div class="overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>
