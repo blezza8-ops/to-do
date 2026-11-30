@@ -448,7 +448,7 @@ ul {
   content: "";
   width: 20px;
   height: 20px;
-  background-image: url("./images/sprite/icon-search.svg");
+  background-image: url(./images/sprite/icon-search.svg);
   background-repeat: no-repeat;
   right: 10px;
   top: 50%;
@@ -458,7 +458,7 @@ ul {
   width: 700px;
 }
 .todo__head-button__theme {
-  background-image: url("./images/sprite/icon-theme-night.svg");
+  background-image: url(./images/sprite/icon-theme-night.svg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: 20px;
@@ -498,7 +498,7 @@ ul {
 .todo__item-checkbox::after {
   content: "";
   position: absolute;
-  background-image: url("./images/sprite/icon-checked.svg");
+  background-image: url(./images/sprite/icon-checked.svg);
   background-color: #6C63FF;
   background-position: center 5px;
   border-radius: 4px;
@@ -516,10 +516,10 @@ ul {
   gap: 16px;
 }
 .todo__item-btn__edit {
-  background-image: url("./images/sprite/icon-edit.svg");
+  background-image: url(./images/sprite/icon-edit.svg);
 }
 .todo__item-btn__delete {
-  background-image: url("./images/sprite/icon-trash.svg");
+  background-image: url(./images/sprite/icon-trash.svg);
   background-size: 20px;
 }
 
