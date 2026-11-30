@@ -22,7 +22,7 @@
     &::after {
       content: "";
       position: absolute;
-      background-image: url(./images/sprite/icon-checked.svg);
+      background-image: url(../images/sprite/icon-checked.svg);
       background-color: $color-purple;
       background-position: center 5px;
       border-radius: 4px;
@@ -45,11 +45,11 @@
   }
 
   &-btn__edit {
-    background-image: url(./images/sprite/icon-edit.svg);
+    background-image: url(../images/sprite/icon-edit.svg);
   }
 
   &-btn__delete {
-    background-image: url(./images/sprite/icon-trash.svg);
+    background-image: url(../images/sprite/icon-trash.svg);
     background-size: 20px;
   }
 }
